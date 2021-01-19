@@ -6,9 +6,9 @@
 
 ## Our goal
 
-* 1. [Save ourselves](https://github.com/x-citizen-foundation/x-citizen/wiki/X-Citizen-Goal#save-ourselves)
-* 1. [Help each other](https://github.com/x-citizen-foundation/x-citizen/wiki/X-Citizen-Goal#help-each-other)
-* 1. [Rebuild our homeland](https://github.com/x-citizen-foundation/x-citizen/wiki/X-Citizen-Goal#rebuild-our-homeland)
+1. [Save ourselves](https://github.com/x-citizen-foundation/x-citizen/wiki/X-Citizen-Goal#save-ourselves)
+1. [Help each other](https://github.com/x-citizen-foundation/x-citizen/wiki/X-Citizen-Goal#help-each-other)
+1. [Rebuild our homeland](https://github.com/x-citizen-foundation/x-citizen/wiki/X-Citizen-Goal#rebuild-our-homeland)
 
 ## Our spirit
 * [Our spirit](https://github.com/x-citizen-foundation/x-citizen/wiki/X-Citizen-Spirit)
